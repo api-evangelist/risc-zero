@@ -64,5 +64,98 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RISC Zero is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+RISC Zero builds zero-knowledge virtual machine (zkVM) technology that enables developers to create verifiable computation applications. By providing a universal zkVM, RISC Zero allows cryptographic proof of program execution, enhancing trust in software supply chains, financial transactions, and privacy-sensitive workloads. The platform offers SDKs, tooling, and documentation to integrate zkVM capabilities into blockchain, cloud, and on‑premise environments, empowering a wide range of industries to prove correctness without revealing underlying data.
+
+**Areas:** Company · ZeroKnowledge · zkVM · VerifiableComputation · Blockchain
+
+## RISC Zero on APIs.io
+
+Everything profiled for RISC Zero is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/risc-zero/](https://apis.io/providers/risc-zero/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [RISC Zero Developer Docs](https://apis.io/apis/risc-zero/risc-zero-developer-docs/) — Developer documentation for RISC Zero's zkVM platform, covering getting started, APIs, and integration guides.
+- [RISC Zero API](https://apis.io/apis/risc-zero/risc-zero-api/) — RISC Zero API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-20); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RISC Zero API Rules](https://apis.io/rules/risc-zero/risc-zero-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RISC Zero Domain Security](https://apis.io/security/risc-zero/risc-zero-domain-security/)
+- [RISC Zero Vulnerability Disclosure](https://apis.io/security/risc-zero/risc-zero-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.risc0.com/)
+- [Documentation](https://dev.risc0.com/)
+- [Getting started](https://dev.risc0.com/api/getting-started)
+- [Security](https://github.com/risc0/risc0/security/policy)
+- [GitHub](https://github.com/risc0)
+
+## API Evangelist rating
+
+**Kin Score 30.3** — thin · rubric 0.27.0 · scored 2026-12-21
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 35.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 15.8 |
+| Developer ergonomics | 21.4 |
+| Access clarity | 0.0 |
+
+**Agent readiness 16.1** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/risc-zero/](https://apis.io/providers/risc-zero/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RISC Zero: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/risc-zero/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
